@@ -28,4 +28,3 @@ public class ConfiguracionController {
         return ResponseEntity.ok(config);
     }
 }
-s
